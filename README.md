@@ -62,7 +62,7 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 * Keep all knobs at minimum before switching on the power supplies; the HT must be OFF while switching on the mains.
 * Do not exceed a beam current of 30 mA, and keep the repeller voltage within the specified range.
 * Terminate all unused ports in matched loads while taking readings.
-* Do not look directly into an open waveguide.
+* Do not look directly into an open wavguide.
 
 ## Result
 
